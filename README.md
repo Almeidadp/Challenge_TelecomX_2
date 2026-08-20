@@ -105,7 +105,7 @@ Este projeto tem como objetivo desenvolver modelos preditivos supervisionados co
 <h3 style="color:#FA8072">👤 Autor</h3>
 
 **Danilo Pelaes de Almeida**  
-Biólogo | Cientista de Dados Júnior | Doutorando em Biodiversidade Tropical  
+Acadêmico em Tecnologia em Ciência de Dados  
 📧 danilopelaes@gmail.com  
 🔗 [LinkedIn](https://www.linkedin.com/in/danilo-almeida-00107b64)
 
